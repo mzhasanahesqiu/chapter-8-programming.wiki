@@ -33,7 +33,13 @@
             <td>0.1.2</td>
             <td>mzhasanahesqiu</td>
             <td>Memperbarui activity diagram dan menambahkan data API</td>
-        </tr>        
+        </tr>
+        <tr>
+            <td>02-11-2021</td>
+            <td>0.1.3</td>
+            <td>mzhasanahesqiu</td>
+            <td>Menambahkan data firebase</td>
+        </tr>
     </tbody>
 </table>
 <hr>
@@ -267,6 +273,30 @@ Untuk fitur <em>save cloud</em> akan menggunakan Firebase yang diakses dengan li
         <tr>
             <td><strong>Email</strong></td>
             <td>1910631170095@student.unsika.ac.id</td>
+        </tr>
+        <tr>
+            <td><strong>Project Name</strong></td>
+            <td>Incremental Game</td>
+        </tr>
+        <tr>
+            <td><strong>Project ID</strong></td>
+            <td>incremental-game-c7c54</td>
+        </tr>
+        <tr>
+            <td><strong>Project Number</strong></td>
+            <td>263881753212</td>
+        </tr>
+        <tr>
+            <td><strong>Project-facing Name</strong></td>
+            <td>project-263881753212</td>
+        </tr>
+        <tr>
+            <td><strong>App ID</strong></td>
+            <td>1:263881753212:android:76398fad203b7498ee7ff9</td>
+        </tr>
+        <tr>
+            <td><strong>Package Name</strong></td>
+            <td>com.sidilo.incrementalgame</td>
         </tr>
         <tr>
             <td><strong>API Compatibility Level</strong></td>
